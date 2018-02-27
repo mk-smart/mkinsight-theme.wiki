@@ -12,3 +12,5 @@ The shortcode supports the following fields:
 
 [mkiicon icon="housing" text="Housing and Environment" link="category/housing-and-environment"]
 ```
+Example of final result
+![mkiinfo example](https://github.com/mk-smart/mkinsight-theme/blob/master/mkiicon.png?raw=true)
