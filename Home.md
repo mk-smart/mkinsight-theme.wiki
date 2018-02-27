@@ -2,10 +2,10 @@ Welcome to the mkinsight-theme wiki!
 
 mkinsight-theme provides several features to edit your content pages and posts in terms of fonts, icons and shortcodes:
 
-- [list of icons](https://github.com/mk-smart/mkinsight-theme/wiki/List-of-Icons)
-- [mkifacts](https://github.com/mk-smart/mkinsight-theme/wiki/mkifacts)
-- [mkiinfo](https://github.com/mk-smart/mkinsight-theme/wiki/mkiinfo)
-- [mkifigure](https://github.com/mk-smart/mkinsight-theme/wiki/mkifigure)
-- [mkiicon](https://github.com/mk-smart/mkinsight-theme/wiki/mkiicon)
+- [list of icons](https://github.com/mk-smart/mkinsight-theme/wiki/List-of-Icons) available using shortcodes supporting icons
+- [mkifacts](https://github.com/mk-smart/mkinsight-theme/wiki/mkifacts), dropdown list used to build Q&A style content
+- [mkiinfo](https://github.com/mk-smart/mkinsight-theme/wiki/mkiinfo), list of boxes used to provide multiple facts about a specific topic 
+- [mkifigure](https://github.com/mk-smart/mkinsight-theme/wiki/mkifigure), used to display a single fact providing numbers and multiple sources
+- [mkiicon](https://github.com/mk-smart/mkinsight-theme/wiki/mkiicon), used to build navigation pages
 
 
