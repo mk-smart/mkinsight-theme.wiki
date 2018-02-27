@@ -30,7 +30,7 @@
 | down-arrow   | ![down-arrow](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/down-arrow.png?raw=true)    |
 | education-blue   | ![education-blue](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/education-blue.png?raw=true)    |
 | education-green   | ![education-green](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/education-green.png?raw=true)    |
-| education-skill   | ![education-skill](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/education-skill.png?raw=true)    |
+| education-skills   | ![education-skills](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/education-skills.png?raw=true)    |
 | electricity-blue   | ![electricity-blue](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/electricity-blue.png?raw=true)    |
 | electricity-green   | ![electricity-green](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/electricity-green.png?raw=true)    |
 | environment   | ![environment](https://github.com/mk-smart/mkinsight-theme/blob/master/assets/img/svg/png/environment.png?raw=true)    |
