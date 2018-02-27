@@ -5,7 +5,7 @@ Shortcode to provide single figures. mkifigure features are:
 - support to list of URL (comma separated) in the ``link`` field
 - parsing of URLs to highlight external links, internal links and links to file
 - highlight of numbers, percentage and ranks within the ``text`` field
-- svg ``icon``s to be selected from the [icon list](https://github.com/mk-smart/mkinsight-theme/wiki/Icons)
+- svg ``icon``s to be selected from the [list of icons](https://github.com/mk-smart/mkinsight-theme/wiki/List-of-Icons)
 
 Example of usage:
 
