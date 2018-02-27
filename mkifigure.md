@@ -16,5 +16,5 @@ Example of usage:
      text="Increase of awsomness of 90.5%, this new feature is at the 1st position of usefulness"
  /]
 ```
-Example of result
+Example of the final result
 ![mkiinfo example](https://github.com/mk-smart/mkinsight-theme/blob/master/mkifigure.png?raw=true)
